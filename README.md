@@ -1,4 +1,4 @@
-# Logic Rule Nonogram
+# Logic Rule Nonogram - Kao Chien I
 
 ## Logic Rule 執行順序
 
@@ -101,24 +101,3 @@
 - DFS。
 - Cache。
 
-## 結案報告想法
-
-- 可以只依靠邏輯規則解完整題
-  - 加入 Conflict Rule、DFS
-- 邏輯規則實作
-  - 改用 bitwise
-  - Board 儲存方式(二維陣列 -> 一維陣列)
-  - 未實作的方法加速方法
-    - Cache (Double hash)
-    - 可能可以實作更多邏輯規則 (?)
-
-## 3/11
-### 發展一個用 fix paint 判斷 conflict 的邏輯規則版本
-
-- 我的版本跟那個版本比較速度
-
-Propagate Time
-1~500題	Line solve	Logic solve	學姊Logic solve
-Tcga2020	0.0180 sec	0.1430 sec	0.1260 sec
-Tcga2021	0.0140 sec	0.1410 sec	0.1400 sec
-Tcga2024	0.0130 sec	0.1260 sec	0.1320 sec
